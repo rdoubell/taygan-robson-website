@@ -12,8 +12,12 @@ const BookingModalContext = createContext<BookingModalContextValue | null>(null)
 export function BookingModalProvider({ children }: { children: ReactNode }) {
   const [isOpen, setIsOpen] = useState(false)
 
-  const open = useCallback(() => setIsOpen(true), [])
-  const openFollowUp = useCallback(() => setIsOpen(true), [])
+  // Booking itself completes inside the appt.guru iframe, so this tracks intent only.
+  const open = useCallback(() => {
+    ;(window as unknown as { fbq?: (...a: unknown[]) => void }).fbq?.("trackCustom", "BookingStarted")
+    setIsOpen(true)
+  }, [])
+  const openFollowUp = open
   const close = useCallback(() => setIsOpen(false), [])
 
   return (

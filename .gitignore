@@ -5,3 +5,6 @@ dist
 .env.local
 .vercel
 .env*
+
+# motion studio render output
+animation/*/out/
