@@ -61,19 +61,44 @@ export default function Hero() {
         </h1>
 
         {/* Subline */}
-        <p
-          style={{
-            fontFamily: "var(--font-body)",
-            fontSize: "clamp(0.95rem, 1.6vw, 1.1rem)",
-            color: "rgba(27,42,74,0.78)",
-            lineHeight: 1.65,
-            maxWidth: "54ch",
-            margin: "0 auto 2.5rem",
-          }}
-        >
-          Strength &amp; conditioning, sports nutrition, injury rehabilitation and performance science.
-          Assessed together, in one online session with Taygan directly.
-        </p>
+        <div style={{ maxWidth: "58ch", margin: "0 auto 2.5rem" }}>
+          <p
+            style={{
+              fontFamily: "var(--font-display)",
+              fontWeight: 700,
+              fontSize: "clamp(1.05rem, 1.9vw, 1.35rem)",
+              color: "var(--color-navy)",
+              lineHeight: 1.3,
+              marginBottom: "0.5rem",
+            }}
+          >
+            Sports Injuries &amp; Return to Performance
+          </p>
+          <p
+            style={{
+              fontFamily: "var(--font-display)",
+              fontWeight: 700,
+              fontSize: "11px",
+              letterSpacing: "0.18em",
+              textTransform: "uppercase",
+              color: "var(--color-gold)",
+              marginBottom: "0.9rem",
+            }}
+          >
+            Rehabilitation · Performance · Nutrition
+          </p>
+          <p
+            style={{
+              fontFamily: "var(--font-body)",
+              fontSize: "clamp(0.95rem, 1.6vw, 1.1rem)",
+              color: "rgba(27,42,74,0.78)",
+              lineHeight: 1.65,
+            }}
+          >
+            Assessed together in one online session with Taygan directly, followed by a written
+            report and plan, backed by a multidisciplinary team.
+          </p>
+        </div>
 
         {/* CTA buttons */}
         <div
