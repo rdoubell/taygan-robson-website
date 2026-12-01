@@ -72,6 +72,7 @@ import Footer from "./sections/Footer"
 import FAQ from "./sections/FAQ"
 import BlogPage from "./pages/Blog"
 import AboutPage from "./pages/About"
+import PrivacyPage from "./pages/Privacy"
 import BlogPost1 from "./pages/BlogPost1"
 import BlogPost2 from "./pages/BlogPost2"
 import BlogPost3 from "./pages/BlogPost3"
@@ -162,6 +163,7 @@ export default function App() {
           <Route path="/blog/rate-of-force-development-rfd-return-to-sport" element={<BlogPost18 />} />
           <Route path="/blog/protein-requirements-glp1-therapy" element={<BlogPost19 />} />
           <Route path="/about" element={<AboutPage />} />
+          <Route path="/privacy" element={<PrivacyPage />} />
         </Routes>
       </BrowserRouter>
       <BookingModal />
