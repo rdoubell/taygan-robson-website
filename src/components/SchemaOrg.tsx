@@ -98,7 +98,7 @@ export function HomeSchema() {
               "@type": "Service",
               name: "Free 10-Minute Screening Call",
               description:
-                "A free 10-minute online call with Taygan directly. Taygan listens to your story — injuries, goals and training history — before anything else begins. No commitment, no fee. Leads into the full 45-minute online consultation and written report.",
+                "A free 10-minute phone call with Taygan directly. Taygan listens to your story — injuries, goals and training history — before anything else begins. No commitment, no fee. Leads into the full 45-minute online consultation and written report.",
             },
           },
         ],

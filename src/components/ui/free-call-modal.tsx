@@ -73,7 +73,7 @@ export default function FreeCallModal() {
             <div className="flex items-start justify-between gap-4" style={{ background: "var(--color-navy)", padding: "1.5rem 1.75rem" }}>
               <div>
                 <p style={{ fontFamily: "var(--font-display)", fontSize: "10px", letterSpacing: "0.3em", textTransform: "uppercase", color: "var(--color-gold)", fontWeight: 600, marginBottom: "0.5rem" }}>
-                  Free · Online · 10 minutes
+                  Free · By phone · 10 minutes
                 </p>
                 <h3 style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "1.3rem", lineHeight: 1.3, color: "#FFFFFF" }}>
                   Request your free call.
