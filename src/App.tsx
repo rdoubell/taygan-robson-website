@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route } from "react-router-dom"
 import { BookingModalProvider } from "./lib/booking-modal-context"
 import { RegionProvider } from "./lib/region-context"
 import BookingModal from "./components/ui/booking-modal"
+import FreeCallModal from "./components/ui/free-call-modal"
 import { useBookingModal } from "./lib/booking-modal-context"
 import SEOMeta from "./components/SEOMeta"
 import { HomeSchema } from "./components/SchemaOrg"
@@ -164,6 +165,7 @@ export default function App() {
         </Routes>
       </BrowserRouter>
       <BookingModal />
+      <FreeCallModal />
       <StickyBookButton />
     </BookingModalProvider>
     </RegionProvider>

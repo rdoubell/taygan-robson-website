@@ -8,7 +8,7 @@ import { useRegion } from "../lib/region-context"
 export default function Pricing() {
   const ref = useRef(null)
   const inView = useInView(ref, { once: true, margin: "-60px" })
-  const { open, openFollowUp } = useBookingModal()
+  const { open, openFollowUp, openFreeCall } = useBookingModal()
   const region = useRegion()
   const [addOnsOpen, setAddOnsOpen] = useState(false)
   const isIntl = region === "intl"
@@ -67,10 +67,10 @@ export default function Pricing() {
           }}
         >
           <p style={{ fontFamily: "var(--font-body)", color: "#14213D", fontSize: "0.9rem", fontWeight: 600, margin: 0 }}>
-            New clients start with a <strong>free 10-minute call</strong> — no forms, no commitment.
+            New clients start with a <strong>free 10-minute call</strong> — no fee, no commitment.
           </p>
           <button
-            onClick={open}
+            onClick={openFreeCall}
             className="inline-flex items-center gap-2 text-[10px] tracking-[0.18em] uppercase font-bold whitespace-nowrap transition-all duration-200 hover:opacity-80"
             style={{
               fontFamily: "var(--font-display)",
