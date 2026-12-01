@@ -87,12 +87,12 @@ export default function FreeCallModal() {
             <div style={{ padding: "1.5rem 1.75rem 1.75rem" }}>
               {status === "done" ? (
                 <p style={{ fontFamily: "var(--font-body)", color: "var(--color-navy)", fontSize: "1.05rem", lineHeight: 1.6 }}>
-                  Thank you. Taygan will call you within 24 hours to arrange your free 10-minute call.
+                  Thank you. Taygan will be in contact to arrange your free 10-minute call.
                 </p>
               ) : (
                 <form onSubmit={submit} style={{ display: "grid", gap: "1rem" }}>
                   <p style={{ fontFamily: "var(--font-body)", color: "rgba(27,42,74,0.78)", fontSize: "0.95rem", lineHeight: 1.6, margin: 0 }}>
-                    Leave your details and Taygan will call you to arrange a time. No fee, no commitment.
+                    Leave your details and Taygan will be in contact to arrange a time. No fee, no commitment.
                   </p>
                   <div style={{ display: "grid", gridTemplateColumns: "1fr 1fr", gap: "0.75rem" }}>
                     <div>
