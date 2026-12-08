@@ -93,7 +93,7 @@ export default function Services() {
   const [expandedIdx, setExpandedIdx] = useState<number | null>(null)
 
   return (
-    <section id="services" className="bg-white" style={{ paddingTop: "5rem" }} ref={ref}>
+    <section id="services" className="bg-white section-pad" style={{ paddingBottom: 0 }} ref={ref}>
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
 
         {/* Section heading */}
@@ -154,12 +154,6 @@ export default function Services() {
                   className={`flex flex-col justify-center px-8 py-12 lg:px-14 transition-colors duration-300 ${imageRight ? "lg:order-2" : "lg:order-1"}`}
                   style={{ background: "var(--surface)" }}
                 >
-                  <span
-                    className="text-[11px] tracking-[0.3em] mb-4"
-                    style={{ fontFamily: "var(--font-display)", color: "rgba(27,42,74,0.7)", fontWeight: 600 }}
-                  >
-                    {svc.num}
-                  </span>
                   <div className="w-8 h-[2px] mb-5" style={{ background: "var(--color-gold)" }} />
                   <h3
                     className="mb-4"
@@ -184,7 +178,7 @@ export default function Services() {
                   {svc.hasDetail ? (
                     <button
                       onClick={() => setExpandedIdx(isExpanded ? null : i)}
-                      className="self-start inline-flex items-center gap-2 px-5 py-2.5 text-[11px] tracking-[0.16em] uppercase font-bold transition-all duration-200 hover:scale-[1.02]"
+                      className="self-start inline-flex items-center gap-2 px-5 py-2.5 text-[11px] tracking-[0.16em] uppercase font-bold transition-all duration-200 btn-premium"
                       style={{
                         fontFamily: "var(--font-display)",
                         background: "var(--color-gold)",
@@ -201,7 +195,7 @@ export default function Services() {
                   ) : (
                     <a
                       href="#pricing"
-                      className="self-start inline-flex items-center gap-2 px-5 py-2.5 text-[11px] tracking-[0.16em] uppercase font-bold transition-all duration-200 hover:scale-[1.02]"
+                      className="self-start inline-flex items-center gap-2 px-5 py-2.5 text-[11px] tracking-[0.16em] uppercase font-bold transition-all duration-200 btn-premium"
                       style={{
                         fontFamily: "var(--font-display)",
                         background: "var(--color-gold)",

@@ -192,6 +192,7 @@ export default function Navbar() {
             {/* Book Now CTA */}
             <button
               onClick={open}
+              className="btn-premium"
               style={{
                 fontFamily: "var(--font-display)",
                 fontSize: "11px",

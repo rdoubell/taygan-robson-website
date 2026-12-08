@@ -57,7 +57,7 @@ export default function Hero() {
           }}
         >
           <span style={{ color: "var(--color-navy)" }}>One Consultation.{" "}</span>
-          <span style={{ color: "var(--color-gold)" }}>Four Disciplines.</span>
+          <span style={{ color: "var(--color-gold)" }}>Three Disciplines.</span>
         </h1>
 
         {/* Subline */}
@@ -73,19 +73,6 @@ export default function Hero() {
             }}
           >
             Sports Injuries &amp; Return to Performance
-          </p>
-          <p
-            style={{
-              fontFamily: "var(--font-display)",
-              fontWeight: 700,
-              fontSize: "11px",
-              letterSpacing: "0.18em",
-              textTransform: "uppercase",
-              color: "var(--color-gold)",
-              marginBottom: "0.9rem",
-            }}
-          >
-            Rehabilitation · Performance · Nutrition
           </p>
           <p
             style={{
@@ -112,6 +99,7 @@ export default function Hero() {
         >
           <a
             href="/#pricing"
+            className="btn-premium"
             style={{
               fontFamily: "var(--font-display)",
               fontSize: "11px",
@@ -126,16 +114,14 @@ export default function Hero() {
               display: "inline-flex",
               alignItems: "center",
               gap: "0.4rem",
-              transition: "opacity 0.2s ease",
             }}
-            onMouseEnter={(e) => ((e.currentTarget as HTMLElement).style.opacity = "0.85")}
-            onMouseLeave={(e) => ((e.currentTarget as HTMLElement).style.opacity = "1")}
           >
             View Pricing <ChevronRight size={13} />
           </a>
 
           <button
             onClick={open}
+            className="btn-premium"
             style={{
               fontFamily: "var(--font-display)",
               fontSize: "11px",
@@ -151,7 +137,6 @@ export default function Hero() {
               display: "inline-flex",
               alignItems: "center",
               gap: "0.4rem",
-              transition: "background 0.2s ease, color 0.2s ease",
             }}
             onMouseEnter={(e) => {
               const el = e.currentTarget as HTMLElement
@@ -168,19 +153,6 @@ export default function Hero() {
           </button>
         </div>
 
-        {/* Eyebrow — below buttons */}
-        <p
-          style={{
-            fontFamily: "var(--font-display)",
-            fontSize: "10px",
-            letterSpacing: "0.32em",
-            textTransform: "uppercase",
-            color: "var(--color-gold)",
-            fontWeight: 700,
-          }}
-        >
-          Online Performance Consulting
-        </p>
       </div>
 
       {/* ── Contained video block ── */}

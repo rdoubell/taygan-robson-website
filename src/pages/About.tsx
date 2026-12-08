@@ -120,17 +120,7 @@ export default function AboutPage() {
       <Navbar />
 
       {/* ── Page header ── */}
-      <div className="pt-36 pb-14 text-center" style={{ background: "var(--color-navy)" }}>
-        <motion.p
-          initial={{ opacity: 0, y: 8 }}
-          animate={{ opacity: 1, y: 0 }}
-          transition={{ duration: 0.5, delay: 0.1 }}
-          className="text-[9px] tracking-[0.48em] uppercase mb-4"
-          style={{ fontFamily: "var(--font-display)", color: "rgba(255,255,255,0.32)" }}
-        >
-          1INC Consulting
-        </motion.p>
-
+      <div className="pt-36 pb-12 text-center" style={{ background: "var(--color-navy)" }}>
         <motion.h1
           initial={{ opacity: 0, y: 18 }}
           animate={{ opacity: 1, y: 0 }}
@@ -178,10 +168,10 @@ export default function AboutPage() {
         className="bg-white"
         style={{ boxShadow: "0 -20px 60px rgba(0,0,0,0.10)" }}
       >
-        <div className="max-w-7xl mx-auto px-6 lg:px-12 py-10 lg:py-12">
+        <div className="max-w-7xl mx-auto px-6 lg:px-12 section-pad">
 
           {/* Top row: photo + bio paragraphs */}
-          <div className="grid lg:grid-cols-[400px_1fr] gap-12 lg:gap-20 items-stretch">
+          <div className="grid lg:grid-cols-[400px_1fr] gap-12 lg:gap-20 items-start">
 
             {/* Photo + stats — flex-col so stats fill remaining height */}
             <div className="flex flex-col">
@@ -208,29 +198,6 @@ export default function AboutPage() {
                     Director &amp; Founder · 1INC Consulting
                   </p>
                 </div>
-              </motion.div>
-
-              {/* Stats — left-aligned, fill remaining height with justify-between */}
-              <motion.div
-                variants={fadeUp(0.22)}
-                initial="hidden"
-                animate={bioInView ? "visible" : "hidden"}
-                className="flex flex-col flex-1 justify-between mt-6"
-              >
-                {stats.map(({ value, label }, i) => (
-                  <div
-                    key={label}
-                    className="flex flex-col items-start"
-                    style={{ borderBottom: i < stats.length - 1 ? "1px solid rgba(0,0,0,0.06)" : "none", paddingBottom: i < stats.length - 1 ? "1rem" : 0, paddingTop: i > 0 ? "1rem" : 0 }}
-                  >
-                    <span style={{ fontFamily: "var(--font-display)", color: "var(--color-gold)", fontSize: "clamp(1.3rem, 2vw, 1.8rem)", fontWeight: 800, lineHeight: 1 }}>
-                      {value}
-                    </span>
-                    <span className="uppercase mt-1" style={{ fontFamily: "var(--font-display)", color: "rgba(0,0,0,0.38)", fontSize: "9px", letterSpacing: "0.24em" }}>
-                      {label}
-                    </span>
-                  </div>
-                ))}
               </motion.div>
             </div>
 
@@ -268,6 +235,25 @@ export default function AboutPage() {
                 Every client starts with a consultation with me. We look at your training, injury history, nutrition and goals. You leave with a written report, a clear plan and a programme, delivered by my team across three practices: Prehab, Pure Science Performance and Sports Nutrition.
               </motion.p>
 
+              <motion.div
+                variants={fadeUp(0.3)}
+                initial="hidden"
+                animate={bioInView ? "visible" : "hidden"}
+                className="grid grid-cols-3 gap-6 pt-6 mt-2"
+                style={{ borderTop: "1px solid rgba(0,0,0,0.08)" }}
+              >
+                {stats.map(({ value, label }) => (
+                  <div key={label} className="flex flex-col items-start">
+                    <span style={{ fontFamily: "var(--font-display)", color: "var(--color-gold)", fontSize: "clamp(1.5rem, 2.4vw, 2.2rem)", fontWeight: 800, lineHeight: 1 }}>
+                      {value}
+                    </span>
+                    <span className="uppercase mt-2" style={{ fontFamily: "var(--font-display)", color: "rgba(0,0,0,0.45)", fontSize: "9px", letterSpacing: "0.24em" }}>
+                      {label}
+                    </span>
+                  </div>
+                ))}
+              </motion.div>
+
             </div>
           </div>
 
@@ -275,18 +261,9 @@ export default function AboutPage() {
       </section>
 
       {/* ── What I Work With — expanded ── */}
-      <section ref={methodsRef} className="py-14 lg:py-20" style={{ background: "var(--color-cream, #F7F6EF)" }}>
+      <section ref={methodsRef} className="section-pad" style={{ background: "var(--color-cream, #F7F6EF)" }}>
         <div className="max-w-7xl mx-auto px-6 lg:px-12">
           <div className="text-center mb-12">
-            <motion.p
-              initial={{ opacity: 0, y: 8 }}
-              animate={methodsInView ? { opacity: 1, y: 0 } : {}}
-              transition={{ duration: 0.5 }}
-              className="text-[9px] tracking-[0.48em] uppercase mb-3"
-              style={{ fontFamily: "var(--font-display)", color: "var(--color-gold)", fontWeight: 600 }}
-            >
-              Methods &amp; Tools
-            </motion.p>
             <motion.h2
               initial={{ opacity: 0, y: 14 }}
               animate={methodsInView ? { opacity: 1, y: 0 } : {}}
@@ -331,7 +308,7 @@ export default function AboutPage() {
       </section>
 
       {/* ── Credentials ── */}
-      <section ref={credRef} className="py-14 lg:py-20" style={{ background: "#FFFFFF" }}>
+      <section ref={credRef} className="section-pad" style={{ background: "#FFFFFF" }}>
         <div className="max-w-7xl mx-auto px-6 lg:px-12 mb-10 text-center">
           <motion.p
             initial={{ opacity: 0, y: 8 }}
@@ -397,7 +374,7 @@ export default function AboutPage() {
       </section>
 
       {/* ── Closing mission statement ── */}
-      <section ref={closingRef} className="py-20 lg:py-28" style={{ background: "var(--color-navy)" }}>
+      <section ref={closingRef} className="section-pad" style={{ background: "var(--color-navy)" }}>
         <div className="max-w-4xl mx-auto px-6 lg:px-12 text-center">
           <motion.div
             initial={{ scaleX: 0, opacity: 0 }}
@@ -441,7 +418,7 @@ export default function AboutPage() {
       </section>
 
       {/* ── LinkedIn ── */}
-      <section ref={linkedinRef} className="py-16 lg:py-20" style={{ background: "#FFFFFF" }}>
+      <section ref={linkedinRef} className="section-pad" style={{ background: "#FFFFFF" }}>
         <div className="max-w-3xl mx-auto px-6 lg:px-12 text-center">
           <motion.div
             variants={fadeUp(0)}
@@ -490,7 +467,7 @@ export default function AboutPage() {
               href="https://www.linkedin.com/in/tayganrobson/"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-3 px-8 py-4 text-[11px] tracking-[0.22em] uppercase font-bold transition-all duration-300 hover:scale-[1.02]"
+              className="inline-flex items-center gap-3 px-8 py-4 text-[11px] tracking-[0.22em] uppercase font-bold transition-all duration-300 btn-premium"
               style={{ fontFamily: "var(--font-display)", background: "var(--color-navy)", color: "#FFFFFF", borderRadius: "var(--radius-pill)" }}
             >
               Follow Taygan on LinkedIn
@@ -500,7 +477,7 @@ export default function AboutPage() {
               href="https://www.instagram.com/1inc.consulting/"
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-3 px-8 py-4 text-[11px] tracking-[0.22em] uppercase font-bold transition-all duration-300 hover:scale-[1.02]"
+              className="inline-flex items-center gap-3 px-8 py-4 text-[11px] tracking-[0.22em] uppercase font-bold transition-all duration-300 btn-premium"
               style={{ fontFamily: "var(--font-display)", background: "var(--color-gold)", color: "var(--color-navy)", borderRadius: "var(--radius-pill)" }}
             >
               Follow on Instagram

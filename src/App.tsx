@@ -37,6 +37,7 @@ function StickyBookButton() {
   return (
     <button
       onClick={open}
+      className="btn-premium"
       style={{
         position: "fixed",
         bottom: "24px",
@@ -53,7 +54,6 @@ function StickyBookButton() {
         border: "none",
         borderRadius: "var(--radius-pill)",
         cursor: "pointer",
-        boxShadow: "0 4px 24px rgba(0,0,0,0.35)",
         whiteSpace: "nowrap",
       }}
     >

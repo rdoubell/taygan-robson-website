@@ -97,7 +97,7 @@ export default function Footer() {
 
             <button
               onClick={open}
-              className="inline-flex items-center justify-center px-6 py-3 text-[10px] tracking-[0.2em] uppercase font-bold transition-all duration-300 hover:scale-[1.02] mt-2"
+              className="inline-flex items-center justify-center px-6 py-3 text-[10px] tracking-[0.2em] uppercase font-bold transition-all duration-300 btn-premium mt-2"
               style={{
                 fontFamily: "var(--font-display)",
                 background: "var(--color-gold)",

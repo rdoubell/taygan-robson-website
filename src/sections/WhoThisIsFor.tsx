@@ -96,16 +96,7 @@ export default function WhoThisIsFor() {
     >
       {/* Heading */}
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
-        <div className="text-center mb-4">
-          <motion.p
-            initial={{ opacity: 0, y: 8 }}
-            animate={inView ? { opacity: 1, y: 0 } : {}}
-            transition={{ duration: 0.5 }}
-            className="text-[10px] tracking-[0.42em] uppercase mb-3"
-            style={{ fontFamily: "var(--font-display)", color: "var(--color-gold)", fontWeight: 600 }}
-          >
-            From Injury to Active or Performance: For Everyone Who Moves.
-          </motion.p>
+        <div className="text-center mb-12">
           <motion.h2
             initial={{ opacity: 0, y: 14 }}
             animate={inView ? { opacity: 1, y: 0 } : {}}

@@ -45,12 +45,6 @@ export default function BookingModal() {
               style={{ background: "var(--color-navy)", padding: "1.75rem 2rem" }}
             >
               <div>
-                <p
-                  className="text-[10px] tracking-[0.3em] uppercase mb-2"
-                  style={{ fontFamily: "var(--font-display)", color: "var(--color-gold)", fontWeight: 600 }}
-                >
-                  1INC Consulting
-                </p>
                 <h3
                   className="text-white"
                   style={{ fontFamily: "var(--font-display)", fontWeight: 700, fontSize: "1.3rem", lineHeight: 1.3 }}

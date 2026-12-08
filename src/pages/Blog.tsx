@@ -312,13 +312,7 @@ export default function BlogPage() {
       <Navbar />
 
       {/* Page header */}
-      <div className="pt-32 pb-10 text-center" style={{ background: "var(--color-navy)" }}>
-        <p
-          className="text-[9px] tracking-[0.45em] uppercase mb-4"
-          style={{ fontFamily: "var(--font-display)", color: "rgba(255,255,255,0.35)" }}
-        >
-          1INC Consulting
-        </p>
+      <div className="pt-36 pb-12 text-center" style={{ background: "var(--color-navy)" }}>
         <h1
           style={{
             fontFamily: "var(--font-display)",

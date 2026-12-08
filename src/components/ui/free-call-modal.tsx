@@ -125,6 +125,7 @@ export default function FreeCallModal() {
                   <button
                     type="submit"
                     disabled={status === "sending"}
+                    className="btn-premium"
                     style={{
                       fontFamily: "var(--font-display)",
                       fontSize: "11px",

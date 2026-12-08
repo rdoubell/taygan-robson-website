@@ -51,7 +51,7 @@ export default function Journey({ showHeading = true }: { showHeading?: boolean 
             initial={{ opacity: 0, y: 14 }}
             animate={inView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.6 }}
-            className="text-center mb-10"
+            className="text-center mb-12"
           >
             <h2 style={{ fontFamily: "var(--font-display)", fontWeight: 800, fontSize: "clamp(1.8rem, 3.5vw, 2.8rem)", color: NAVY, lineHeight: 1.1 }}>
               The Process<span style={{ color: GOLD }}>.</span>
