@@ -204,3 +204,5 @@ body {
   .btn-premium, .btn-premium::after { transition: none; }
   .btn-premium:hover:not(:disabled) { transform: none; }
 }
+
+@keyframes stickyIn { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }

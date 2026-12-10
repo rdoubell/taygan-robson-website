@@ -9,10 +9,10 @@ import SEOMeta from "./components/SEOMeta"
 import { HomeSchema } from "./components/SchemaOrg"
 
 function StickyBookButton() {
-  const { open, isOpen } = useBookingModal()
+  const { openFreeCall, isOpen, isFreeCallOpen } = useBookingModal()
   const [nearPricing, setNearPricing] = useState(false)
-  // On mobile, hide until the hero has scrolled out of view
-  const [pastHero, setPastHero] = useState(() => window.innerWidth >= 1024)
+  // Appears quietly once the visitor is about halfway down the page (mobile and desktop)
+  const [pastHalf, setPastHalf] = useState(false)
 
   useEffect(() => {
     const pricing = document.getElementById("pricing")
@@ -24,19 +24,20 @@ function StickyBookButton() {
   }, [])
 
   useEffect(() => {
-    if (window.innerWidth >= 1024) return // desktop always shows; observer not needed
-    const hero = document.getElementById("hero")
-    if (!hero) { setPastHero(true); return }
-    const obs = new IntersectionObserver(([e]) => setPastHero(!e.isIntersecting), { threshold: 0 })
-    obs.observe(hero)
-    return () => obs.disconnect()
+    const onScroll = () => {
+      const max = document.documentElement.scrollHeight - window.innerHeight
+      setPastHalf(max > 0 && window.scrollY / max >= 0.5)
+    }
+    onScroll()
+    window.addEventListener("scroll", onScroll, { passive: true })
+    return () => window.removeEventListener("scroll", onScroll)
   }, [])
 
-  if (isOpen || nearPricing || !pastHero) return null
+  if (isOpen || isFreeCallOpen || nearPricing || !pastHalf) return null
 
   return (
     <button
-      onClick={open}
+      onClick={openFreeCall}
       className="btn-premium"
       style={{
         position: "fixed",
@@ -55,9 +56,10 @@ function StickyBookButton() {
         borderRadius: "var(--radius-pill)",
         cursor: "pointer",
         whiteSpace: "nowrap",
+        animation: "stickyIn 0.4s ease both",
       }}
     >
-      Book a Consultation
+      Book a Free Call
     </button>
   )
 }
